@@ -1,0 +1,28 @@
+## Visual Studio, Build, dan Temporary Files
+
+# Visual Studio files
+*.user
+*.suo
+*.sln.docstates
+*.sln.idecstates
+*.njsproj.user
+*.aps
+*.vspscc
+*.vssscc
+*.waf
+*.webtest
+*.testsettings
+
+# Perubahan .NET Core/Visual Studio Code
+*.csproj.user
+
+# Folder Visual Studio sementara/cache (Penyebab error "Permission denied")
+# Folder ini TIDAK BOLEH di commit
+.vs/
+
+# Binaries for build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/

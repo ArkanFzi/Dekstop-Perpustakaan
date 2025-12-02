@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{430B78DF-8AC0-4035-A0CC-C899954D6ADC}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Perpustakaan_Aksata_Baru_2</RootNamespace>
+    <AssemblyName>Perpustakaan_Aksata_Baru_2</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CariBuku.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CariBuku.Designer.cs">
+      <DependentUpon>CariBuku.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DashboardAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DashboardAdmin.Designer.cs">
+      <DependentUpon>DashboardAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DashboardSiswa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DashboardSiswa.Designer.cs">
+      <DependentUpon>DashboardSiswa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Kategori.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Kategori.Designer.cs">
+      <DependentUpon>Kategori.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Koneksi.cs" />
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Master Penulis.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Master Penulis.Designer.cs">
+      <DependentUpon>Master Penulis.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterBuku.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MasterBuku.Designer.cs">
+      <DependentUpon>MasterBuku.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterRak.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MasterRak.Designer.cs">
+      <DependentUpon>MasterRak.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MasterSiswa.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MasterSiswa.Designer.cs">
+      <DependentUpon>MasterSiswa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PeminjamanAktif.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PeminjamanAktif.Designer.cs">
+      <DependentUpon>PeminjamanAktif.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PeminjamanBuku.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PeminjamanBuku.Designer.cs">
+      <DependentUpon>PeminjamanBuku.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Penerbit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Penerbit.Designer.cs">
+      <DependentUpon>Penerbit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PengembalianBuku.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PengembalianBuku.Designer.cs">
+      <DependentUpon>PengembalianBuku.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Register.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Register.Designer.cs">
+      <DependentUpon>Register.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RiwayatTranksaksi.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="RiwayatTranksaksi.Designer.cs">
+      <DependentUpon>RiwayatTranksaksi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StatistikAdmin.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="StatistikAdmin.Designer.cs">
+      <DependentUpon>StatistikAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StatistikSiswa.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="StatistikSiswa.Designer.cs">
+      <DependentUpon>StatistikSiswa.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="CariBuku.resx">
+      <DependentUpon>CariBuku.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DashboardAdmin.resx">
+      <DependentUpon>DashboardAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DashboardSiswa.resx">
+      <DependentUpon>DashboardSiswa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Kategori.resx">
+      <DependentUpon>Kategori.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Master Penulis.resx">
+      <DependentUpon>Master Penulis.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterBuku.resx">
+      <DependentUpon>MasterBuku.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterRak.resx">
+      <DependentUpon>MasterRak.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MasterSiswa.resx">
+      <DependentUpon>MasterSiswa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PeminjamanAktif.resx">
+      <DependentUpon>PeminjamanAktif.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PeminjamanBuku.resx">
+      <DependentUpon>PeminjamanBuku.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Penerbit.resx">
+      <DependentUpon>Penerbit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PengembalianBuku.resx">
+      <DependentUpon>PengembalianBuku.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Register.resx">
+      <DependentUpon>Register.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RiwayatTranksaksi.resx">
+      <DependentUpon>RiwayatTranksaksi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StatistikAdmin.resx">
+      <DependentUpon>StatistikAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StatistikSiswa.resx">
+      <DependentUpon>StatistikSiswa.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\profile.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\read.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\admin.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
